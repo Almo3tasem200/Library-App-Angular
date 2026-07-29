@@ -1,1 +1,17 @@
 /* You can add global styles to this file, and also import other style files */
+
+
+/* Main app background */
+
+body {
+  background-image: 
+    linear-gradient(
+      rgba(17, 24, 39, 0.85),
+      rgba(17, 24, 39, 0.95)
+    ),
+    url('/assets/library.jpg');
+
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
